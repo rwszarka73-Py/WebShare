@@ -1,0 +1,18 @@
+{
+  "name": "WebShare",
+  "title": "WebShare",
+  "version": "1.0.0",
+  "description": "Share a folder from this computer through a small web server",
+  "company": "",
+  "copyright": "",
+  "icon": "icon.svg",
+  "startup": "main.py",
+  "startupForm": "Form1",
+  "interpreter": "",
+  "args": "",
+  "workingDir": "",
+  "env": "",
+  "publishSingleFile": false,
+  "publishDeb": true,
+  "external": false
+}

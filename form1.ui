@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form1</class>
+ <widget class="QMainWindow" name="Form1">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>680</width><height>620</height></rect></property>
+  <property name="minimumSize"><size><width>560</width><height>560</height></size></property>
+  <property name="windowTitle"><string>WebShare</string></property>
+  <property name="startPosition" stdset="0"><string>CenterScreen</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="designSize" stdset="0"><string>680,620</string></property>
+   <widget class="QLabel" name="titleLabel">
+    <property name="geometry"><rect><x>20</x><y>14</y><width>640</width><height>32</height></rect></property>
+    <property name="text"><string>WebShare</string></property>
+    <property name="anchor" stdset="0"><string>Top, Left, Right</string></property>
+   </widget>
+   <widget class="QLabel" name="subtitleLabel">
+    <property name="geometry"><rect><x>20</x><y>46</y><width>640</width><height>20</height></rect></property>
+    <property name="text"><string>Share a folder from this computer with anyone who has a web browser.</string></property>
+    <property name="anchor" stdset="0"><string>Top, Left, Right</string></property>
+   </widget>
+   <widget class="QLabel" name="folderLabel">
+    <property name="geometry"><rect><x>20</x><y>82</y><width>300</width><height>20</height></rect></property>
+    <property name="text"><string>Folder to share</string></property>
+   </widget>
+   <widget class="QLineEdit" name="folderTextBox">
+    <property name="geometry"><rect><x>20</x><y>104</y><width>530</width><height>32</height></rect></property>
+    <property name="readOnly"><bool>true</bool></property>
+    <property name="placeholderText"><string>Click Browse... to choose a folder</string></property>
+    <property name="anchor" stdset="0"><string>Top, Left, Right</string></property>
+   </widget>
+   <widget class="QPushButton" name="browseButton">
+    <property name="geometry"><rect><x>560</x><y>104</y><width>100</width><height>32</height></rect></property>
+    <property name="text"><string>Browse...</string></property>
+    <property name="anchor" stdset="0"><string>Top, Right</string></property>
+   </widget>
+   <widget class="QLabel" name="portLabel">
+    <property name="geometry"><rect><x>20</x><y>150</y><width>100</width><height>20</height></rect></property>
+    <property name="text"><string>Port</string></property>
+   </widget>
+   <widget class="QSpinBox" name="portNumeric">
+    <property name="geometry"><rect><x>20</x><y>172</y><width>110</width><height>32</height></rect></property>
+    <property name="minimum"><number>1024</number></property>
+    <property name="maximum"><number>65535</number></property>
+    <property name="value"><number>8000</number></property>
+   </widget>
+   <widget class="QLabel" name="passwordLabel">
+    <property name="geometry"><rect><x>150</x><y>150</y><width>220</width><height>20</height></rect></property>
+    <property name="text"><string>Password (optional)</string></property>
+   </widget>
+   <widget class="QLineEdit" name="passwordTextBox">
+    <property name="geometry"><rect><x>150</x><y>172</y><width>220</width><height>32</height></rect></property>
+    <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+    <property name="placeholderText"><string>Leave blank for none</string></property>
+   </widget>
+   <widget class="QCheckBox" name="showPasswordCheckBox">
+    <property name="geometry"><rect><x>380</x><y>177</y><width>70</width><height>22</height></rect></property>
+    <property name="text"><string>Show</string></property>
+   </widget>
+   <widget class="QCheckBox" name="uploadsCheckBox">
+    <property name="geometry"><rect><x>460</x><y>177</y><width>200</width><height>22</height></rect></property>
+    <property name="text"><string>Let visitors upload files</string></property>
+   </widget>
+   <widget class="QPushButton" name="startButton">
+    <property name="geometry"><rect><x>20</x><y>222</y><width>640</width><height>46</height></rect></property>
+    <property name="text"><string>Start Sharing</string></property>
+    <property name="anchor" stdset="0"><string>Top, Left, Right</string></property>
+   </widget>
+   <widget class="QLabel" name="statusLabel">
+    <property name="geometry"><rect><x>20</x><y>278</y><width>640</width><height>22</height></rect></property>
+    <property name="text"><string>Stopped</string></property>
+    <property name="anchor" stdset="0"><string>Top, Left, Right</string></property>
+   </widget>
+   <widget class="QLabel" name="localLabel">
+    <property name="geometry"><rect><x>20</x><y>312</y><width>400</width><height>20</height></rect></property>
+    <property name="text"><string>Same Wi-Fi / network - share this address:</string></property>
+   </widget>
+   <widget class="QLineEdit" name="localUrlTextBox">
+    <property name="geometry"><rect><x>20</x><y>334</y><width>420</width><height>32</height></rect></property>
+    <property name="readOnly"><bool>true</bool></property>
+    <property name="anchor" stdset="0"><string>Top, Left, Right</string></property>
+   </widget>
+   <widget class="QPushButton" name="copyLocalButton">
+    <property name="geometry"><rect><x>450</x><y>334</y><width>100</width><height>32</height></rect></property>
+    <property name="text"><string>Copy</string></property>
+    <property name="anchor" stdset="0"><string>Top, Right</string></property>
+   </widget>
+   <widget class="QPushButton" name="openLocalButton">
+    <property name="geometry"><rect><x>560</x><y>334</y><width>100</width><height>32</height></rect></property>
+    <property name="text"><string>Open</string></property>
+    <property name="anchor" stdset="0"><string>Top, Right</string></property>
+   </widget>
+   <widget class="QLabel" name="publicLabel">
+    <property name="geometry"><rect><x>20</x><y>378</y><width>130</width><height>20</height></rect></property>
+    <property name="text"><string>Over the internet:</string></property>
+   </widget>
+   <widget class="QCheckBox" name="internetCheckBox">
+    <property name="geometry"><rect><x>150</x><y>377</y><width>400</width><height>22</height></rect></property>
+    <property name="text"><string>Secure internet link (no router setup needed)</string></property>
+    <property name="checked"><bool>true</bool></property>
+   </widget>
+   <widget class="QLineEdit" name="publicUrlTextBox">
+    <property name="geometry"><rect><x>20</x><y>400</y><width>420</width><height>32</height></rect></property>
+    <property name="readOnly"><bool>true</bool></property>
+    <property name="anchor" stdset="0"><string>Top, Left, Right</string></property>
+   </widget>
+   <widget class="QPushButton" name="copyPublicButton">
+    <property name="geometry"><rect><x>450</x><y>400</y><width>100</width><height>32</height></rect></property>
+    <property name="text"><string>Copy</string></property>
+    <property name="anchor" stdset="0"><string>Top, Right</string></property>
+   </widget>
+   <widget class="QPushButton" name="helpButton">
+    <property name="geometry"><rect><x>560</x><y>400</y><width>100</width><height>32</height></rect></property>
+    <property name="text"><string>How?</string></property>
+    <property name="anchor" stdset="0"><string>Top, Right</string></property>
+   </widget>
+   <widget class="QLabel" name="activityLabel">
+    <property name="geometry"><rect><x>20</x><y>446</y><width>300</width><height>20</height></rect></property>
+    <property name="text"><string>Activity</string></property>
+   </widget>
+   <widget class="QPushButton" name="clearLogButton">
+    <property name="geometry"><rect><x>580</x><y>442</y><width>80</width><height>26</height></rect></property>
+    <property name="text"><string>Clear</string></property>
+    <property name="anchor" stdset="0"><string>Top, Right</string></property>
+   </widget>
+   <widget class="QPlainTextEdit" name="logTextArea">
+    <property name="geometry"><rect><x>20</x><y>472</y><width>640</width><height>130</height></rect></property>
+    <property name="readOnly"><bool>true</bool></property>
+    <property name="anchor" stdset="0"><string>Top, Bottom, Left, Right</string></property>
+   </widget>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>browseButton</tabstop><tabstop>portNumeric</tabstop><tabstop>passwordTextBox</tabstop>
+  <tabstop>showPasswordCheckBox</tabstop><tabstop>uploadsCheckBox</tabstop><tabstop>startButton</tabstop>
+  <tabstop>localUrlTextBox</tabstop><tabstop>copyLocalButton</tabstop><tabstop>openLocalButton</tabstop><tabstop>internetCheckBox</tabstop>
+  <tabstop>publicUrlTextBox</tabstop><tabstop>copyPublicButton</tabstop><tabstop>helpButton</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>
